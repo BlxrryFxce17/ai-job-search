@@ -1,24 +1,36 @@
-<p align="center">
-  <img src="assets/mascot/pip_flight_loop.gif" alt="Pip, the courier bird" width="200">
-</p>
+<div align="center">
+  <img src="assets/mascot/pip_flight_loop.gif" alt="Pip, the courier bird" width="160" />
+  <h1>AI Job Search</h1>
+  <p>A Claude Code workflow for evaluating job fit, tailoring application materials, and preparing for interviews. This is a fork of the upstream open-source project.</p>
+  <p>
+    <a href="SETUP.md"><img src="https://img.shields.io/badge/Setup_Guide-2563EB?style=for-the-badge" alt="Setup Guide" /></a>
+    <a href="https://github.com/ai-job-search-dev/ai-job-search"><img src="https://img.shields.io/badge/Upstream_Project-24292F?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Upstream Project" /></a>
+    <a href="LICENSE"><img src="https://img.shields.io/badge/MIT_License-2D8659?style=for-the-badge" alt="MIT License" /></a>
+  </p>
+  <p>
+    <img src="https://img.shields.io/badge/Claude_Code-C15F3C?style=for-the-badge&amp;logo=claude&amp;logoColor=white" alt="Claude Code" />
+    <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&amp;logo=python&amp;logoColor=white" alt="Python" />
+    <img src="https://img.shields.io/badge/Bun-272727?style=for-the-badge&amp;logo=bun&amp;logoColor=white" alt="Bun" />
+    <img src="https://img.shields.io/badge/LaTeX-008080?style=for-the-badge&amp;logo=latex&amp;logoColor=white" alt="LaTeX" />
+  </p>
+</div>
 
-# AI Job Search
+---
 
-*The job search that runs on your machine.*
+## Project at a Glance
 
-<p align="center">
-  <a href="https://trendshift.io/repositories/43622?utm_source=trendshift-badge&amp;utm_medium=badge&amp;utm_campaign=badge-trendshift-43622" target="_blank" rel="noopener noreferrer"><img src="https://trendshift.io/api/badge/trendshift/repositories/43622/daily" alt="MadsLorentzen%2Fai-job-search | Trendshift" width="250" height="55"/></a>
-</p>
-
-[![CI](https://github.com/MadsLorentzen/ai-job-search/actions/workflows/ci.yml/badge.svg)](https://github.com/MadsLorentzen/ai-job-search/actions/workflows/ci.yml)
-
-An AI-powered job application framework built on [Claude Code](https://claude.com/claude-code). Fork it, fill in your profile, and let Claude evaluate job postings, tailor your CV, write cover letters, and prepare you for interviews.
+- Compare job descriptions with a structured candidate profile and identify fit gaps.
+- Draft and review role-specific CVs and cover letters; review the final materials yourself.
+- Track applications and prepare for interviews with reusable notes and examples.
+- The bundled job-board integrations include several Danish portals; see the upstream guide for adapting them to other markets.
 
 > Note: This is an independent open-source project and is not affiliated with, endorsed by, sponsored by, or maintained by Anthropic. Anthropic and Claude Code are referenced only to describe the toolchain this workflow uses.
 >
 > This project has **no affiliated cryptocurrency, token, or paid sponsorship program**. Anything claiming otherwise is unauthorized and should be treated as a scam. The only ways to support the project are the Ko-fi link below and contributing on GitHub.
 
 ## Does it actually work?
+
+*The following account is by upstream creator Mads Lorentzen.*
 
 I'm a geophysicist by training. When my position was cut in late 2025, I built this framework to run my own job search - the same `/scrape`, `/apply`, and `/interview` workflow in this repo, used weekly, on my own career. I was upfront about it with every employer I spoke to, and instead of counting against me, it usually sparked a genuine technical conversation.
 
